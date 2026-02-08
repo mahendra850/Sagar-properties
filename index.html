@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sagar Properties | Mahendra Khan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --dark-bg: #0f1216; --card-bg: #1a1e23; --gold: #d4af37; --white: #ffffff; --whatsapp: #25D366;
+        }
+        body { margin: 0; font-family: 'Poppins', sans-serif; background-color: var(--dark-bg); color: var(--white); display: flex; justify-content: center; padding: 20px; }
+        .main-card { width: 100%; max-width: 420px; background: var(--card-bg); border-radius: 30px; overflow: hidden; border: 1px solid rgba(212, 175, 55, 0.2); }
+        
+        .hero-section { height: 250px; background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80'); background-size: cover; background-position: center; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .roof-design { width: 220px; height: 30px; position: relative; margin-bottom: -10px; }
+        .roof-line-left, .roof-line-right { position: absolute; width: 52%; height: 2px; background: var(--gold); top: 15px; }
+        .roof-line-left { left: 0; transform: rotate(-15deg); }
+        .roof-line-right { right: 0; transform: rotate(15deg); }
+
+        .logo-area { display: flex; align-items: center; gap: 15px; z-index: 10; }
+        .logo-text { font-family: 'Playfair Display', serif; font-size: 40px; color: var(--gold); margin: 0; }
+        .circle-4 { width: 38px; height: 38px; border: 1.5px solid var(--gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--gold); font-weight: 700; font-size: 22px; }
+        
+        .profile-info { padding: 25px; text-align: center; }
+        .location-tag { color: var(--gold); font-size: 11px; margin-top: 8px; opacity: 0.9; display: flex; align-items: center; justify-content: center; gap: 5px; line-height: 1.4; padding: 0 10px; }
+        
+        .btn-group { display: flex; flex-direction: column; gap: 10px; margin: 20px 0; }
+        .btn { text-decoration: none; padding: 15px; border-radius: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 10px; }
+        .btn-call { background: var(--gold); color: #000; }
+        .btn-wa { border: 1px solid var(--whatsapp); color: var(--whatsapp); }
+
+        .action-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 20px; border-top: 1px solid #333; padding-top: 25px; }
+        .action-item { display: flex; flex-direction: column; align-items: center; text-decoration: none; }
+        .action-btn { background: rgba(212, 175, 55, 0.05); color: var(--gold); width: 85px; height: 85px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 800; border: 1px solid var(--gold); transition: 0.3s; }
+        .btn-label-hi { font-size: 10px; margin-top: 2px; font-weight: 400; }
+        .action-item:hover .action-btn { background: var(--gold); color: #000; }
+
+        .gallery-box { margin-top: 25px; background: #12151a; border-radius: 15px; padding: 15px; border: 1px solid #333; text-align: left; }
+        #view-photos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 15px; }
+        .property-img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid #333; }
+        .img-container { position: relative; }
+        .del-btn { position: absolute; top: -5px; right: -5px; background: #ff4444; color: #fff; border: none; border-radius: 50%; width: 22px; height: 22px; font-size: 14px; cursor: pointer; display: none; z-index: 5; }
+        
+        .admin-login-btn { cursor: pointer; opacity: 0.5; font-size: 12px; margin-top: 25px; display: inline-flex; align-items: center; gap: 5px; text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<div class="main-card">
+    <div class="hero-section">
+        <div class="roof-design"><div class="roof-line-left"></div><div class="roof-line-right"></div></div>
+        <div class="logo-area"><h1 class="logo-text">SAGAR</h1><div class="circle-4">4</div></div>
+        <div style="color:var(--gold); letter-spacing:5px; font-size:20px; font-weight:300;">PROPERTIES</div>
+    </div>
+
+    <div class="profile-info">
+        <div style="font-size:24px; font-weight:600;">Mahendra Khan</div>
+        <div style="color:var(--gold); font-size:13px; letter-spacing:1px; font-weight:600;">PROFESSIONAL PROPERTY DEALER</div>
+        <div class="location-tag">
+            <i class="fa-solid fa-location-dot"></i> 
+            <span>Near New Sagar Hotel, Falna Bedal Road, Falna, Pali, Rajasthan</span>
+        </div>
+
+        <div class="btn-group">
+            <a href="tel:+919785085019" class="btn btn-call"><i class="fa-solid fa-phone"></i> CALL NOW</a>
+            <a href="https://wa.me/919785085019" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i> WHATSAPP</a>
+        </div>
+
+        <div class="action-grid">
+            <a href="https://wa.me/919785085019?text=नमस्ते, मुझे प्रॉपर्टी खरीदनी है।" class="action-item">
+                <div class="action-btn">BUY <span class="btn-label-hi">खरीदें</span></div>
+            </a>
+            <a href="https://wa.me/919785085019?text=नमस्ते, मुझे प्रॉपर्टी किराए पर चाहिए।" class="action-item">
+                <div class="action-btn">RENT <span class="btn-label-hi">किराया</span></div>
+            </a>
+            <a href="https://wa.me/919785085019?text=नमस्ते, मुझे अपनी प्रॉपर्टी बेचनी है।" class="action-item">
+                <div class="action-btn">SELL <span class="btn-label-hi">बेचें</span></div>
+            </a>
+        </div>
+
+        <div class="gallery-box">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <span style="font-size:13px; color:var(--gold); font-weight:600; letter-spacing:1px;">PROPERTY GALLERY</span>
+                <label id="addBtn" style="display:none; font-size:11px; background:var(--gold); color:#000; padding:5px 12px; border-radius:6px; cursor:pointer; font-weight:bold;">+ ADD PHOTO</label>
+                <input type="file" id="pInp" style="display:none" multiple onchange="preview(event)">
+            </div>
+            <div id="view-photos-grid"></div>
+        </div>
+
+        <div class="admin-login-btn" onclick="openAdmin()"><i class="fa-solid fa-lock"></i> Admin Login</div>
+        <footer style="margin-top:25px; font-size:10px; color:#444; letter-spacing:1px;">© 2026 SAGAR PROPERTIES</footer>
+    </div>
+</div>
+
+<script>
+    let adminActive = false;
+    let savedPhotos = JSON.parse(localStorage.getItem('sagar_photos')) || [];
+
+    // Load photos on startup
+    window.onload = () => {
+        const grid = document.getElementById('view-photos-grid');
+        savedPhotos.forEach((src, index) => {
+            addPhotoToUI(src, index);
+        });
+    };
+
+    function openAdmin() {
+        let pass = prompt("Enter Admin Password:");
+        if(pass === "Mehendra04") {
+            adminActive = true;
+            document.getElementById('addBtn').style.display = 'block';
+            alert("Admin Access Granted!");
+            updateDeleteButtons();
+        } else {
+            alert("Incorrect Password!");
+        }
+    }
+
+    function preview(event) {
+        if(!adminActive) return;
+        const files = event.target.files;
+        for(let file of files) {
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                const src = e.target.result;
+                savedPhotos.push(src);
+                localStorage.setItem('sagar_photos', JSON.stringify(savedPhotos));
+                addPhotoToUI(src, savedPhotos.length - 1);
+            };
+            reader.readAsDataURL(file);
+        }
+    }
+
+    function addPhotoToUI(src, index) {
+        const grid = document.getElementById('view-photos-grid');
+        const container = document.createElement('div');
+        container.className = 'img-container';
+        container.dataset.index = index;
+        container.innerHTML = `
+            <img src="${src}" class="property-img">
+            <button class="del-btn" onclick="deletePhoto(${index})">×</button>
+        `;
+        grid.appendChild(container);
+        if(adminActive) updateDeleteButtons();
+    }
+
+    function deletePhoto(index) {
+        savedPhotos.splice(index, 1);
+        localStorage.setItem('sagar_photos', JSON.stringify(savedPhotos));
+        location.reload(); // Refresh to update indices
+    }
+
+    function updateDeleteButtons() {
+        document.querySelectorAll('.del-btn').forEach(btn => btn.style.display = 'block');
+    }
+</script>
+
+</body>
+</html>
